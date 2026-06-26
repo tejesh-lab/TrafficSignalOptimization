@@ -1,4 +1,4 @@
-import tkinter as tk
+import tkintiter as tk
 from tkinter import messagebox, scrolledtext
 import time
 
